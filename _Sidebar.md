@@ -1,0 +1,8 @@
+  * [Home](https://github.com/AlgoLab/mp3treesim/wiki/Home)
+  * [Installation](https://github.com/AlgoLab/mp3treesim/wiki/Installation)
+  * [Usage](https://github.com/AlgoLab/mp3treesim/wiki/Usage)
+    * [Command Line Interface](https://github.com/AlgoLab/mp3treesim/wiki/Command-Line-Interface)
+    * [Python Module](https://github.com/AlgoLab/mp3treesim/wiki/Python-Module)
+  * [Examples](https://github.com/AlgoLab/mp3treesim/wiki/Examples)
+    * [Tree similarity](https://github.com/AlgoLab/mp3treesim/wiki/Tree-Similarity)
+    * [Clustering](https://github.com/AlgoLab/mp3treesim/wiki/Clustering)
