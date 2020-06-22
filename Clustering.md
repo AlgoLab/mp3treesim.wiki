@@ -1,5 +1,12 @@
 # Clustering trees using `mp3treesim`
 
+**NOTE**: To replicate this code it is necessary to clone the repository, 
+the trees used here are located in 
+[mp3treesim/examples/trees](https://github.com/AlgoLab/mp3treesim/tree/master/examples/trees).
+
+A Jupyter Notebook of this file is available at 
+[mp3treesim/examples/clustering.ipynb](https://github.com/AlgoLab/mp3treesim/blob/master/examples/clustering.ipynb).
+
 ### Import `mp3treesim` module installed via `pip`
 
 
