@@ -1,6 +1,6 @@
 * [Home](https://github.com/AlgoLab/mp3treesim/wiki/Home)
 * [Installation](https://github.com/AlgoLab/mp3treesim/wiki/Installation)
-* [Input formats](https://github.com/AlgoLab/mp3treesim/wiki/Input-format)
+* [Input formats](https://github.com/AlgoLab/mp3treesim/wiki/Input-formats)
 * [Usage](https://github.com/AlgoLab/mp3treesim/wiki/Usage)
   * [Command Line Interface](https://github.com/AlgoLab/mp3treesim/wiki/Command-Line-Interface)
   * [Python Module](https://github.com/AlgoLab/mp3treesim/wiki/Python-Module)
