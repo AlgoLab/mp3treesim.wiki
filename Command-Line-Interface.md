@@ -1,4 +1,3 @@
-# Command Line Interface (CLI)
 Once installed the tool can be used directly from the command line using the command `mp3treesim`
 with the following arguments:
 
