@@ -1,5 +1,3 @@
-# Usage
-
 The method can be used as a CLI tool or it can be import into a Python script
 and used as a module.
 
