@@ -1,5 +1,3 @@
-# Python Module
-
 Once installed the tool can be imported in any Python 3.6+ script
 
 ```python
