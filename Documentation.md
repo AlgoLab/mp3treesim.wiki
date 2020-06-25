@@ -5,24 +5,6 @@
 
 ## FUNCTIONS
 
-### Build tree from networkx AGraph
-```text
-build_tree(T, labeled_only=False, exclude=None)
-    Builds the MP3-treesim tree representation from a networkx representation.
-
-    NOTE: the tree must have a attribute `label` for each node. Labels in a node
-    must be separated by a comma.
-
-    Parameters:
-    T (nx.nx_agraph): Tree in networkx representation
-    labeled_only (bool): If true nodes without attribute `label` 
-    will be ignored, meaning that T is a partially labeled tree.
-    exclude (list(str)): List of labels to exclude from computation
-
-    Returns:
-    Tree: MP3-treesim tree representation
-```
-
 ### Create tree structure from DOT file
 ```
 read_dotfile(path, labeled_only=False, exclude=None)
@@ -61,6 +43,24 @@ read_dotstring(string, labeled_only=False, exclude=None)
     Tree: MP3-treesim tree representation
 ```
 
+### Build tree from networkx AGraph
+```text
+build_tree(T, labeled_only=False, exclude=None)
+    Builds the MP3-treesim tree representation from a networkx representation.
+
+    NOTE: the tree must have a attribute `label` for each node. Labels in a node
+    must be separated by a comma.
+
+    Parameters:
+    T (nx.nx_agraph): Tree in networkx representation
+    labeled_only (bool): If true nodes without attribute `label` 
+    will be ignored, meaning that T is a partially labeled tree.
+    exclude (list(str)): List of labels to exclude from computation
+
+    Returns:
+    Tree: MP3-treesim tree representation
+```
+
 ### Draw trees
 ```
 draw_tree(tree):
@@ -81,7 +81,7 @@ draw_tree(tree):
 
 ### Computation of similarity
 ```
-similarity(tree1, tree2, mode='sigmoid')
+similarity(tree1, tree2, mode='sigmoid', cores=1)
     Compute the similarity score of the two trees.
     
     Parameters: 
