@@ -1,4 +1,4 @@
-# Clustering trees using `mp3treesim`
+## Clustering trees using `mp3treesim`
 
 **NOTE**: To replicate this code it is necessary to clone the repository, 
 the trees used here are located in 
