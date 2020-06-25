@@ -1,5 +1,3 @@
-# Input format
-
 `MP3` can read files and string in DOT format 
 or it can build the structure from a `networkx AGraph` tree.
 
