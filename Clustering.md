@@ -7,7 +7,7 @@ the trees used here are located in
 A Jupyter Notebook of this file is available at 
 [mp3treesim/examples/clustering.ipynb](https://github.com/AlgoLab/mp3treesim/blob/master/examples/clustering.ipynb).
 
-### Import `mp3treesim` module installed via `pip`
+### Import `mp3treesim` module
 
 
 ```python
