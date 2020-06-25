@@ -145,3 +145,22 @@ by using the argument `cores` by default it is set to 1, if a value of
 
 score = mp3.similarity(tree1, tree2, cores=8)
 ```
+
+## Draw trees
+
+It is possible to use `networkx` and `pygraphviz` to draw the trees built 
+in `MP3`:
+
+```python
+# given a tree
+mp3.draw_tree(tree)
+```
+
+**NOTE 1:** Networkx uses matplotlib to display the tree. If you are using a Notebook-like
+environment (Jupyter, CoLab) it will be display automatically. 
+If you are using it from command line it will be necessary to run `plt.show()` to 
+display it.
+
+**NOTE 2:** Due to an unreliable behaviour of netxwork and pygraph it is necessary to
+create a copy of the input tree and loop over the nodes twice. Beware this in case
+you want to display very large trees.
